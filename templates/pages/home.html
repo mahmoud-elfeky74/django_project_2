@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My portfolio</title>
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Skills</a>
+            <a href="#">Contact</a>
+        </nav>
+    </header>
+    <div class="info">
+        <div class="image">
+            <img src="{% static 'images/image.jpg'%}" alt="">
+        </div>
+        <div class="data">
+            <h1>{{name|title}}</h1>
+            <br/>
+            <p>A passionate Computer Science student interested in software development,<br/> algorithms, and building innovative web applications.<br/> Eager to learn and contribute to real-world projects.</p>
+        </div>
+    </div>
+    <div class="skills">
+        <h1>My Skills</h1>
+        <div class="skilldiv">
+            <div class="skill">
+                <p><img src="{% static 'images/html.png' %}" alt=""><br/>HTML</p>
+            </div>
+            <div class="skill">
+                <p><img src="{% static 'images/css_3.png' %}" alt=""><br/>CSS</p>
+            </div>
+            <div class="skill">
+                <p><img src="{% static 'images/cplusplus.png' %}" alt=""><br/>C++</p>
+            </div>
+            <div class="skill">
+                <p><img src="{% static 'images/java.png' %}" alt=""><br/>Java</p>
+            </div>
+            <div class="skill">
+                <p><img src="{% static 'images/python.png' %}" alt=""><br/>Python</p>
+            </div>
+        </div>
+    </div>
+    <footer>
+        <h1>Contact Me</h1>
+        <p>Email:mahmoudelfeky@gamil.com<br/>
+        phone:+201552859833
+        </p>
+    </footer>
+    
+</body>
+</html>
